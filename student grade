@@ -1,0 +1,27 @@
+name = input("Enter student name: ")
+marks = int(input("Enter student marks: "))
+for i in range(1,11): 
+ if marks >= 90 and marks <= 100:
+    grade = "A+"
+
+ elif marks >=80:
+    grade = "A"
+
+ elif marks >= 70:
+    grade = "B"
+
+ elif marks >= 60:
+    grade = "C"
+
+ elif marks >= 50:
+    grade = "D"
+
+ elif marks >= 0:
+    grade = "Fail"
+
+else:
+    grade = "Invalid Marks"
+
+print("Student Name:", name)
+print("Student Marks:", marks)
+print("Student Grade:", grade)
